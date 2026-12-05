@@ -1,0 +1,18 @@
+{
+  "allowed_hosts": [
+    "127.0.0.1",
+    "localhost"
+  ],
+  "allowed_ports": [
+    80,
+    443,
+    3000,
+    5000,
+    8000,
+    8080,
+    8443
+  ],
+  "request_timeout_seconds": 4,
+  "max_response_bytes": 200000,
+  "user_agent": "SentinelSwarmAI/1.0 (authorized lab assessment)"
+}
